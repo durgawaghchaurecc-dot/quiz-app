@@ -1,0 +1,13 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  height: 100vh;
+  background-image: linear-gradient(90deg, #d53369 0%, #daae51 100%);
+
+}
+.container .index{
+  margin: auto;
+  font-size: 18px;
+}
